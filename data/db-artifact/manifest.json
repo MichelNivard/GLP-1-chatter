@@ -1,16 +1,16 @@
 {
   "chunk_size": 78643200,
-  "compressed_sha256": "9718c972ac8045804f87d6de6fc1e5e53d70e719624483273d482ee491a2d107",
-  "compressed_size": 60519810,
+  "compressed_sha256": "a6c74a91e5599c1653d6e8995a81af10aef5413480d9b97b4044a65e954df134",
+  "compressed_size": 60519809,
   "database": "glp1_reports.sqlite3",
   "format": 1,
   "parts": [
     {
       "name": "glp1_reports.sqlite3.gz.part0001",
-      "sha256": "9718c972ac8045804f87d6de6fc1e5e53d70e719624483273d482ee491a2d107",
-      "size": 60519810
+      "sha256": "a6c74a91e5599c1653d6e8995a81af10aef5413480d9b97b4044a65e954df134",
+      "size": 60519809
     }
   ],
-  "uncompressed_sha256": "a183e045cf25677c45cd930f67b10ae133a6c04fa37f04cc0ae93cf80acb2ea0",
+  "uncompressed_sha256": "dc00bccc10426d665e2518bfc98162f200b0e90567f31011e227573ef3c9afc8",
   "uncompressed_size": 456019968
 }
